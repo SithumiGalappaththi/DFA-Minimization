@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Aca\\L4S1\\Reseach\\Opencv\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC13D841-D75E-43EA-A186-A03D4DE5D036}|Project1\\Project1.vcxproj|D:\\Aca\\L4S1\\Reseach\\Opencv\\Project1\\Project1\\imp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FC13D841-D75E-43EA-A186-A03D4DE5D036}|Project1\\Project1.vcxproj|solutionrelative:Project1\\imp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "imp.cpp",
+              "DocumentMoniker": "D:\\Aca\\L4S1\\Reseach\\Opencv\\Project1\\Project1\\imp.cpp",
+              "RelativeDocumentMoniker": "Project1\\imp.cpp",
+              "ToolTip": "D:\\Aca\\L4S1\\Reseach\\Opencv\\Project1\\Project1\\imp.cpp",
+              "RelativeToolTip": "Project1\\imp.cpp",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAAAMcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-01-08T08:00:31.866Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
